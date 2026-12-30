@@ -23,7 +23,7 @@ class Component extends DCLogic {
       v[k] = s[k]; v['set_' + k] = (e) => this.setState({ [k]: e.target.value });
     });
     Object.keys(G).forEach((k) => {
-      v['g_' + k] = G[k].map((o, i) => { const on = s['r_' + k] === i; return { label: o[0], sub: o[1], on: on ? 'true' : 'false', bg: on ? '#0B4A92' : '#FFFFFF', fg: on ? '#FFFFFF' : '#16233A', bd: on ? '#0B4A92' : '#8794A8', pick: () => this.setState({ ['r_' + k]: i }) }; });
+      v['g_' + k] = G[k].map((o, i) => { const on = s['r_' + k] === i; return { label: o[0], sub: o[1], on: on ? 'true' : 'false', bg: on ? '#0957C4' : '#FFFFFF', fg: on ? '#FFFFFF' : '#16233A', bd: on ? '#0957C4' : '#8794A8', pick: () => this.setState({ ['r_' + k]: i }) }; });
       G[k].forEach((o, i) => { v[k + '_' + i] = s['r_' + k] === i; });
     });
     Object.keys(L).forEach((k) => {

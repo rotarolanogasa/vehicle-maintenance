@@ -1,6 +1,6 @@
 body { margin: 0; background: #F2F5F9; }
-a { color: #0B4A92; }
-a:hover { color: #083A73; }
+a { color: #0957C4; }
+a:hover { color: #07459C; }
 .t { border-collapse: separate; border-spacing: 0; overflow: clip; border: 1px solid #D5DDE8; border-radius: 10px; }
 .t tbody tr:last-child td, .t tbody tr:last-child th { border-bottom: 0 !important; }
 button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #F2A900; outline-offset: 2px; }
@@ -14,8 +14,8 @@ body { padding-bottom: 80px; }
 .notas h2 { margin: 0; font-size: 20px; }
 .notas label { display: block; margin: 12px 0 6px; font-weight: 600; font-size: 14px; }
 .notas input, .notas textarea { box-sizing: border-box; width: 100%; padding: 10px 12px; border: 1px solid #8794A8; border-radius: 8px; font: 400 16px/1.4 Inter, 'Segoe UI', sans-serif; color: inherit; }
-.notas button { min-height: 44px; padding: 0 16px; border: 1px solid #0B4A92; border-radius: 8px; background: #fff; color: #0B4A92; font: 600 15px Inter, 'Segoe UI', sans-serif; cursor: pointer; }
-.notas .fuerte { background: #0B4A92; color: #fff; }
+.notas button { min-height: 44px; padding: 0 16px; border: 1px solid #0957C4; border-radius: 8px; background: #fff; color: #0957C4; font: 600 15px Inter, 'Segoe UI', sans-serif; cursor: pointer; }
+.notas .fuerte { background: #0957C4; color: #fff; }
 .notas > .fuerte { width: 100%; margin-top: 12px; }
 .notas .aviso { min-height: 22px; margin: 10px 0; color: #176339; font-weight: 600; }
 .notas ol { margin: 0; padding: 0; list-style: none; }
@@ -24,3 +24,4 @@ body { padding-bottom: 80px; }
 .notas small { color: #55627A; font-size: 13px; }
 .envio { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 12px; border-top: 1px solid #D5DDE8; }
 .envio[hidden] { display: none; }
+@media(max-width:800px){div:has(>nav[aria-label="Menú del portal"]){align-content:flex-start}}
