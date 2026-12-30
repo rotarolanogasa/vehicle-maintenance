@@ -2,7 +2,7 @@
 
 Pantallas navegables del mantenimiento preventivo, correctivo y auxilio mecánico. Es un sitio estático: no tiene servidor ni base de datos.
 
-- `index.html` es la portada. Desde ahí se entra al inicio de cada perfil: chofer, administrador, jefe de mecánicos, mecánico y mecánico máster.
+- `index.html` es la portada. Desde ahí se entra al inicio de cada perfil: conductor, administrador, coordinador, mecánico y mecánico máster.
 - `app.js` dibuja las pantallas y maneja las observaciones.
 - Los nombres, placas, montos, DNI, RUC y documentos son de ejemplo.
 
